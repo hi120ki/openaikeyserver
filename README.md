@@ -92,6 +92,10 @@ To set up Google OAuth2 authentication:
 10. Add them to your `.env` file as `CLIENT_ID` and `CLIENT_SECRET`
 11. Also set your redirect URI in the `.env` file as `REDIRECT_URI`
 
+## Documentation
+
+- [Short-Lived OpenAI API Access Key](https://hi120ki.github.io/docs/ai-security/short-lived-key/) — Architecture overview, security considerations, and setup guide for issuing short-lived OpenAI API keys via Google OAuth2/OIDC.
+
 ## License
 
 MIT License
